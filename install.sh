@@ -2,7 +2,7 @@
 set -euo pipefail
 
 DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-STOW_PACKAGES=(zsh git scripts systemd mango terminal desktop vscode ai-tools)
+STOW_PACKAGES=(zsh git scripts systemd mango terminal desktop vscode ai-tools wallpapers)
 
 usage() {
   cat <<EOF
@@ -59,7 +59,8 @@ stow_dotfiles() {
     "$HOME/.local/bin" \
     "$HOME/.agents" \
     "$HOME/.claude" \
-    "$HOME/.codex"
+    "$HOME/.codex" \
+    "$HOME/wallpapers"
 
   echo "==> Stowing packages into $HOME..."
   cd "$DOTFILES_DIR"

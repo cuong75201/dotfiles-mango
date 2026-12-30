@@ -15,6 +15,7 @@ Personal dotfiles managed with **GNU Stow**.
 | `desktop` | Fcitx5, Fontconfig, GTK 3, Thunar, Autostart (`zalo.desktop`), `mimeapps.list` |
 | `vscode` | VS Code `settings.json`, `keybindings.json`, `snippets/` |
 | `ai-tools` | OpenCode config/skills, `.agents/skills`, Claude `settings.json`, Codex `config.toml` *(API key redacted)* |
+| `wallpapers` | `~/wallpapers/` collection |
 | `packages/` | Exported `pacman.txt`, `aur.txt`, `flatpak.txt`, `vscode-extensions.txt` |
 
 ## Fresh Install
@@ -35,7 +36,6 @@ stow -t "$HOME" zsh git mango terminal
 
 1. **Restore separate backups (not in Git)**:
    - `~/.ssh/` (`id_ed25519`, `id_ed25519.pub`, `known_hosts`) — set permissions `chmod 700 ~/.ssh && chmod 600 ~/.ssh/id_ed25519`
-   - `~/wallpapers/`
 2. **Re-authenticate CLI tools**:
    - `gh auth login`
    - Fill in `experimental_bearer_token` in `~/.codex/config.toml` (redacted before commit)
