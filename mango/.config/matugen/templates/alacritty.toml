@@ -1,0 +1,50 @@
+[colors.primary]
+background = "{{colors.background.dark.hex}}"
+foreground = "{{colors.on_surface.dark.hex}}"
+dim_foreground = "{{colors.on_surface_variant.dark.hex}}"
+
+[colors.cursor]
+text = "{{colors.background.dark.hex}}"
+cursor = "{{colors.source_color.dark.hex}}"
+
+[colors.vi_mode_cursor]
+text = "{{colors.background.dark.hex}}"
+cursor = "{{colors.secondary.dark.hex}}"
+
+[colors.selection]
+text = "{{colors.on_surface.dark.hex}}"
+background = "{{colors.surface_container_high.dark.hex}}"
+
+[colors.search.matches]
+foreground = "{{colors.on_primary.dark.hex}}"
+background = "{{colors.source_color.dark.hex}}"
+
+[colors.normal]
+black = "{{colors.surface_container.dark.hex}}"
+red = "{{colors.error.dark.hex}}"
+green = "{{colors.source_color.dark.hex}}"
+yellow = "{{colors.tertiary.dark.hex}}"
+blue = "{{colors.source_color.dark.hex}}"
+magenta = "{{colors.secondary.dark.hex}}"
+cyan = "{{colors.source_color.dark.hex}}"
+white = "{{colors.on_surface.dark.hex}}"
+
+[colors.bright]
+black = "{{colors.outline.dark.hex}}"
+red = "{{colors.error_container.dark.hex}}"
+green = "{{colors.primary_container.dark.hex}}"
+yellow = "{{colors.tertiary_container.dark.hex}}"
+blue = "{{colors.source_color.dark.hex}}"
+magenta = "{{colors.secondary_fixed_dim.dark.hex}}"
+cyan = "{{colors.source_color.dark.hex}}"
+white = "{{colors.on_surface_variant.dark.hex}}"
+
+[colors.dim]
+black = "{{colors.surface_container_low.dark.hex}}"
+red = "{{colors.error.dark.hex}}"
+green = "{{colors.source_color.dark.hex}}"
+yellow = "{{colors.tertiary.dark.hex}}"
+blue = "{{colors.source_color.dark.hex}}"
+magenta = "{{colors.secondary.dark.hex}}"
+cyan = "{{colors.source_color.dark.hex}}"
+white = "{{colors.outline.dark.hex}}"

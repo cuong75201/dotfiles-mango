@@ -1,0 +1,73 @@
+window {
+    background-image: url("{{image}}");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: {{colors.background.dark.hex}};
+    color: {{colors.on_surface.dark.hex}};
+}
+
+#window-box {
+    min-width: 440px;
+    padding: 38px 42px;
+    border: 1px solid {{colors.outline_variant.dark.hex}};
+    border-radius: 24px;
+    background-color: alpha({{colors.surface_container.dark.hex}}, 0.94);
+    box-shadow: 0 16px 42px alpha(#000000, 0.45);
+}
+
+#clock-label {
+    margin-bottom: 2px;
+    color: {{colors.primary.dark.hex}};
+    font-size: 64px;
+    font-weight: 700;
+}
+
+#date-label {
+    margin-bottom: 24px;
+    color: {{colors.on_surface_variant.dark.hex}};
+    font-size: 15px;
+}
+
+#input-label {
+    color: {{colors.on_surface_variant.dark.hex}};
+    font-size: 13px;
+}
+
+#input-field {
+    min-height: 42px;
+    padding: 0 14px;
+    border: 1px solid {{colors.outline_variant.dark.hex}};
+    border-radius: 12px;
+    background-color: {{colors.surface_container_high.dark.hex}};
+    color: {{colors.on_surface.dark.hex}};
+    caret-color: {{colors.primary.dark.hex}};
+}
+
+#input-field:focus {
+    border-color: {{colors.primary.dark.hex}};
+    box-shadow: 0 0 0 2px alpha({{colors.primary.dark.hex}}, 0.25);
+}
+
+#unlock-button {
+    min-height: 38px;
+    padding: 0 18px;
+    border: 0;
+    border-radius: 12px;
+    background: {{colors.primary.dark.hex}};
+    color: {{colors.on_primary.dark.hex}};
+    font-weight: 600;
+}
+
+#unlock-button:hover {
+    background: {{colors.primary_container.dark.hex}};
+    color: {{colors.on_primary_container.dark.hex}};
+}
+
+#warning-label {
+    color: {{colors.tertiary.dark.hex}};
+}
+
+#error-label {
+    color: {{colors.error.dark.hex}};
+}

@@ -1,0 +1,53 @@
+model_provider = "OpenAI"
+model = "gpt-6.1-sol"
+review_model = "gpt-6.1-sol"
+web_search = "live"
+disable_response_storage = true
+network_access = "enabled"
+windows_wsl_setup_acknowledged = true
+
+[model_providers.OpenAI]
+name = "OpenAI"
+base_url = "https://api.xingchiapi.com/v1"
+model_catalog_url = "https://api.xingchiapi.com/v1/models"
+wire_api = "responses"
+requires_openai_auth = false
+experimental_bearer_token = "REPLACE_WITH_YOUR_API_KEY"
+http_headers = { "x-openai-actor-authorization" = "local-image-extension" }
+
+[features]
+api_key_model_discovery = true
+image_generation = true
+goals = true
+
+
+[projects."/home/cuong75201/.config/quickshell/mybar"]
+trust_level = "trusted"
+
+[projects."/home/cuong75201/Projects/seminar/AI-Content-Generation-Framework"]
+trust_level = "trusted"
+
+[projects."/home/cuong75201/Projects/seminar/cuong75201-AI-Generation-Framework-With-Ollama"]
+trust_level = "trusted"
+
+[projects."/home/cuong75201/Projects/j2ee/schedule_multi_hospital"]
+trust_level = "trusted"
+
+[tui]
+screen_reader_detection_done = true
+
+[tui.model_availability_nux]
+"gpt-6.1-sol" = 4
+
+[marketplaces.postman]
+source_type = "git"
+source = "https://github.com/postmanlabs/postman-plugin.git"
+
+[plugins."postman@postman"]
+enabled = true
+
+[hooks.state]
+
+[hooks.state."postman@postman:hooks/codex-hooks.json:session_start:0:0"]
+trusted_hash = "sha256:b67ddd1ece328f5a6f9103ce011bb58adb8411daea644f284732cff85d15cbb3"
+trusted_content_hash = "sha256:caed24827acf9eb45a0af043be1a37535e83ff8c0b6bfd94caa482caba5f4722"

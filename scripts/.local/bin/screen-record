@@ -1,0 +1,63 @@
+#!/bin/sh
+
+set -eu
+
+mode="${1:-full}"
+runtime_dir="${XDG_RUNTIME_DIR:-/tmp/screen-record-$(id -u)}"
+pid_file="$runtime_dir/screen-record.pid"
+video_dir="$HOME/Videos/Recordings"
+
+mkdir -p "$runtime_dir" "$video_dir"
+
+# Either shortcut stops the recording currently in progress.
+if [ -f "$pid_file" ]; then
+    recorder_pid=$(sed -n '1p' "$pid_file")
+    if [ -n "$recorder_pid" ] && kill -0 "$recorder_pid" 2>/dev/null; then
+        kill -INT "$recorder_pid"
+        exit 0
+    fi
+    rm -f "$pid_file"
+fi
+
+case "$mode" in
+    full)
+        geometry=""
+        label="toàn màn hình"
+        ;;
+    region)
+        geometry=$(slurp) || exit 0
+        [ -n "$geometry" ] || exit 0
+        label="vùng đã chọn"
+        ;;
+    *)
+        notify-send "Quay màn hình" "Chế độ không hợp lệ: $mode"
+        exit 2
+        ;;
+esac
+
+output="$video_dir/recording-$(date +%Y-%m-%d_%H-%M-%S).mp4"
+
+if [ -n "$geometry" ]; then
+    wf-recorder --geometry "$geometry" --file "$output" &
+else
+    wf-recorder --file "$output" &
+fi
+recorder_pid=$!
+printf '%s\n' "$recorder_pid" > "$pid_file"
+notify-send "Đang quay $label" "Nhấn lại phím tắt để dừng."
+
+set +e
+wait "$recorder_pid"
+status=$?
+set -e
+
+if [ "$(sed -n '1p' "$pid_file" 2>/dev/null || true)" = "$recorder_pid" ]; then
+    rm -f "$pid_file"
+fi
+
+if [ "$status" -eq 0 ] || [ "$status" -eq 130 ]; then
+    notify-send "Đã lưu video" "$output"
+else
+    notify-send "Quay màn hình thất bại" "wf-recorder thoát với mã $status"
+fi
+

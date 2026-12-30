@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+
+battery_dir=${BATTERY_DIR:-/sys/class/power_supply/BAT0}
+interval=${CHECK_INTERVAL:-30}
+warned=0
+
+while true; do
+    if { read -r status < "$battery_dir/status" &&
+         read -r capacity < "$battery_dir/capacity"; } 2>/dev/null &&
+       [[ $capacity =~ ^[0-9]{1,3}$ ]]; then
+        capacity=$((10#$capacity))
+        if [[ $status != Discharging ]] || (( capacity > 20 )); then
+            warned=0
+        elif (( capacity <= 10 && warned < 2 )); then
+            notify-send --urgency=critical --icon=battery-caution \
+                'Pin sắp hết' "Còn ${capacity}% pin. Hãy cắm sạc ngay." && warned=2
+        elif (( capacity <= 20 && warned == 0 )); then
+            notify-send --urgency=normal --icon=battery-low \
+                'Pin yếu' "Còn ${capacity}% pin. Bạn nên cắm sạc." && warned=1
+        fi
+    fi
+    sleep "$interval"
+done

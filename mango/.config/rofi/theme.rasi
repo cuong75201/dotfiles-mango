@@ -1,0 +1,63 @@
+@import "matugen-colors.rasi"
+
+* {
+    background-color: transparent;
+    text-color: @on-surface;
+    spacing: 0;
+}
+
+window {
+    width: 620px;
+    border: 1px;
+    border-color: @outline;
+    border-radius: 18px;
+    background-color: @surface;
+    padding: 14px;
+}
+
+mainbox { spacing: 12px; }
+
+inputbar {
+    background-color: @surface-container-high;
+    border-radius: 12px;
+    padding: 12px 14px;
+    spacing: 10px;
+}
+
+prompt { color: @primary; }
+entry { placeholder: "Search…"; placeholder-color: @on-surface-variant; }
+
+listview {
+    lines: 8;
+    columns: 1;
+    fixed-height: false;
+    scrollbar: false;
+    spacing: 5px;
+}
+
+element {
+    padding: 10px 12px;
+    border-radius: 10px;
+    spacing: 12px;
+}
+
+element normal.normal { text-color: @on-surface; }
+element alternate.normal { text-color: @on-surface; }
+element selected.normal {
+    background-color: @primary-container;
+    text-color: @on-primary-container;
+}
+
+element-icon { size: 25px; }
+element-text { vertical-align: 0.5; }
+
+mode-switcher { spacing: 6px; }
+button {
+    padding: 8px;
+    border-radius: 9px;
+    text-color: @on-surface-variant;
+}
+button selected {
+    background-color: @secondary-container;
+    text-color: @on-secondary-container;
+}

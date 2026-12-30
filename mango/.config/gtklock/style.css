@@ -1,0 +1,73 @@
+window {
+    background-image: url("/home/cuong75201/wallpapers/20537474.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #111418;
+    color: #b6b8be;
+}
+
+#window-box {
+    min-width: 440px;
+    padding: 38px 42px;
+    border: 1px solid #363a41;
+    border-radius: 24px;
+    background-color: alpha(#1d2024, 0.94);
+    box-shadow: 0 16px 42px alpha(#000000, 0.45);
+}
+
+#clock-label {
+    margin-bottom: 2px;
+    color: #6e97c7;
+    font-size: 64px;
+    font-weight: 700;
+}
+
+#date-label {
+    margin-bottom: 24px;
+    color: #90949c;
+    font-size: 15px;
+}
+
+#input-label {
+    color: #90949c;
+    font-size: 13px;
+}
+
+#input-field {
+    min-height: 42px;
+    padding: 0 14px;
+    border: 1px solid #363a41;
+    border-radius: 12px;
+    background-color: #272a2f;
+    color: #b6b8be;
+    caret-color: #6e97c7;
+}
+
+#input-field:focus {
+    border-color: #6e97c7;
+    box-shadow: 0 0 0 2px alpha(#6e97c7, 0.25);
+}
+
+#unlock-button {
+    min-height: 38px;
+    padding: 0 18px;
+    border: 0;
+    border-radius: 12px;
+    background: #6e97c7;
+    color: #002646;
+    font-weight: 600;
+}
+
+#unlock-button:hover {
+    background: #033c67;
+    color: #93bdef;
+}
+
+#warning-label {
+    color: #a28cb0;
+}
+
+#error-label {
+    color: #ff5c50;
+}

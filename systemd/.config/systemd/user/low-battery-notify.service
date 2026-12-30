@@ -1,0 +1,11 @@
+[Unit]
+Description=Low battery desktop notifications
+PartOf=mango-session.target
+
+[Service]
+ExecStart=%h/.local/bin/low-battery-notify
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=mango-session.target

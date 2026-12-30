@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=zalo
+Comment=zalostartup script
+Exec=/opt/zalo/zalo --hidden
+StartupNotify=false
+Terminal=false

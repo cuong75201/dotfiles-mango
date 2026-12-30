@@ -1,0 +1,7 @@
+{
+  "primary": "{{colors.source_color.dark.hex}}",
+  "secondary": "{{colors.secondary.dark.hex}}",
+  "background": "{{colors.background.dark.hex}}",
+  "surface": "{{colors.surface.dark.hex}}",
+  "textOnSurface": "{{colors.on_surface.dark.hex}}"
+}

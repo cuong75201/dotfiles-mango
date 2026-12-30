@@ -1,0 +1,28 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Runtime state & caches
+.last-wallpaper
+.zhistory
+.zcompdump*
+cached_layouts
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Compiled binaries inside skills
+skills/*/scripts/bin/
+
+# Secrets — never commit these
+.env
+.env.*
+*.key
+*.pem
+id_ed25519
+id_rsa
+auth.json
+.credentials.json

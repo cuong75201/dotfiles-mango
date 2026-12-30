@@ -1,0 +1,13 @@
+* {
+    background: #111418;
+    surface: #1d2024;
+    surface-container-high: #272a2f;
+    on-surface: #b6b8be;
+    on-surface-variant: #90949c;
+    primary: #6e97c7;
+    primary-container: #033c67;
+    on-primary-container: #93bdef;
+    secondary-container: #2f3b4a;
+    on-secondary-container: #aebace;
+    outline: #363a41;
+}

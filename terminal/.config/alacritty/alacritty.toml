@@ -1,0 +1,26 @@
+[general]
+import = [
+"~/.config/alacritty/matugen.toml"
+]
+
+[window]
+opacity = 0.9
+
+[window.padding]
+x = 5
+y = 5
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
+
+[font.bold]
+family = "JetBrainsMono Nerd Font"
+style = "Bold"
+
+[font.italic]
+family = "JetBrainsMono Nerd Font"
+style = "Italic"
+
+[font]
+size = 12

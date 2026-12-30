@@ -1,0 +1,23 @@
+[config.wallpaper]
+command = ""
+
+set=true
+[templates.colors]
+input_path="~/.config/matugen/templates/colors.json"
+output_path="~/.local/state/quickshell/colors.json"
+
+[templates.alacritty]
+input_path="~/.config/matugen/templates/alacritty.toml"
+output_path="~/.config/alacritty/matugen.toml"
+
+[templates.gtklock]
+input_path="~/.config/matugen/templates/gtklock.css"
+output_path="~/.config/gtklock/style.css"
+
+[templates.rofi]
+input_path="~/.config/matugen/templates/rofi-colors.rasi"
+output_path="~/.config/rofi/matugen-colors.rasi"
+
+[templates.thunar]
+input_path="~/.config/matugen/templates/thunar.css"
+output_path="~/.config/gtk-3.0/gtk.css"

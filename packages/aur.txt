@@ -1,0 +1,14 @@
+am
+antigravity
+datagrip
+datagrip-jre
+google-chrome
+ngrok
+postman-bin
+redisinsight-bin
+smem
+visual-studio-code-bin
+wayfreeze
+wlogout
+yay
+yay-debug
